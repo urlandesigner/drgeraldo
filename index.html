@@ -23,7 +23,7 @@
 
 <link rel="preload" href="fonts/fraunces-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/karla-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="styles.css?v=8">
 
 <script type="application/ld+json">
 {
@@ -131,11 +131,10 @@
       </div>
 
       </div>
-
     </div>
   </section>
 
-  <section id="incomodo" class="incomodo fundo-claro">
+  <section id="incomodo" class="incomodo">
     <div class="container">
       <h2>Exames em mãos, mas ainda sem respostas?</h2>
       <p><strong>Um exame isolado nem sempre explica o que você sente. Na consulta, sintomas, histórico e resultados são avaliados em conjunto. Cada decisão é explicada com clareza.</strong></p>
@@ -144,9 +143,16 @@
 
   <section id="sobre" class="sobre">
     <div class="container">
-      <h2>Sobre mim</h2>
+      <div class="sobre__foto">
+        <img src="img/consultorio-1440.webp"
+             srcset="img/consultorio-800.webp 800w, img/consultorio-1440.webp 1440w"
+             sizes="(min-width: 900px) 60vw, 92vw"
+             width="1440" height="1078" loading="lazy"
+             alt="Dr. Geraldo sentado à mesa do consultório">
+      </div>
 
       <div class="sobre__texto">
+      <h2>Sobre mim</h2>
       <p>
         Minha atuação é voltada ao cuidado de pessoas com obesidade e alterações
         da tireoide, dos hormônios e do metabolismo.
@@ -163,16 +169,15 @@
         passos e por que eles fazem sentido.
       </p>
 
-      </div>
-
       <ul class="credenciais" role="list">
-        <li><strong>CRM-ES 10212</strong></li>
+        <li>CRM-ES 10212</li>
         <li>Vila Velha, ES</li>
         <li>Atendimento particular</li>
       </ul>
+      </div>
     </div>
   </section>
-  <section id="consulta" class="consulta fundo-claro">
+  <section id="consulta" class="consulta">
     <div class="container">
       <h2>Como é a consulta</h2>
       <p class="consulta__intro">
@@ -274,7 +279,7 @@
       </div>
     </div>
   </section>
-  <section id="pacientes" class="pacientes fundo-claro">
+  <section id="pacientes" class="pacientes">
     <div class="container">
       <h2>O que dizem os pacientes</h2>
       <p>
@@ -284,29 +289,29 @@
 
       <div class="depoimentos">
         <blockquote class="depoimento">
-          <p>"Explica as coisas olhando nos seus olhos."</p>
+          <p>“Explica as coisas olhando nos seus olhos.”</p>
           <footer>Paciente anônimo · novembro de 2018</footer>
         </blockquote>
 
         <blockquote class="depoimento">
-          <p>"Você sai do consultório sem nenhuma dúvida."</p>
+          <p>“Você sai do consultório sem nenhuma dúvida.”</p>
           <footer>Paciente anônimo · janeiro de 2017</footer>
         </blockquote>
 
         <blockquote class="depoimento">
-          <p>"Demorou um pouco, mas valeu a pena esperar. Médico atencioso e simpático."</p>
+          <p>“Demorou um pouco, mas valeu a pena esperar. Médico atencioso e simpático.”</p>
           <footer>Paciente anônimo · junho de 2017</footer>
         </blockquote>
 
         <blockquote class="depoimento">
-          <p>"Entendeu minhas necessidades e montou um plano de ação adequado."</p>
+          <p>“Entendeu minhas necessidades e montou um plano de ação adequado.”</p>
           <footer>Fabiano de Paula · agosto de 2023</footer>
         </blockquote>
       </div>
 
       <p>
         <a class="link-editorial" href="https://www.doctoralia.com.br/geraldo-andrade-do-norte/generalista/vila-velha"
-           rel="noopener"><span>Ler as 13 avaliações no Doctoralia</span><span aria-hidden="true">↗</span></a>
+           rel="noopener"><span>Ler as 13 avaliações no Doctoralia</span><span class="seta" aria-hidden="true"></span></a>
       </p>
     </div>
   </section>
@@ -322,7 +327,7 @@
             <dd>
               <strong>Instituto Médico Itapoã</strong><br>
               Rua Humberto Serrano, 995 · Itapoã, Vila Velha, ES · CEP 29101-463
-              <a class="consultorio__rota link-editorial" href="https://www.google.com/maps/search/?api=1&amp;query=Instituto%20M%C3%A9dico%20Itapo%C3%A3%2C%20Rua%20Humberto%20Serrano%2C%20995%2C%20Vila%20Velha%20-%20ES" target="_blank" rel="noopener"><span>Ver rota no Google Maps</span><span aria-hidden="true">↗</span></a>
+              <a class="consultorio__rota link-editorial" href="https://www.google.com/maps/search/?api=1&amp;query=Instituto%20M%C3%A9dico%20Itapo%C3%A3%2C%20Rua%20Humberto%20Serrano%2C%20995%2C%20Vila%20Velha%20-%20ES" target="_blank" rel="noopener"><span>Ver rota no Google Maps</span><span class="seta" aria-hidden="true"></span></a>
             </dd>
           </div>
 
@@ -352,12 +357,12 @@
           referrerpolicy="no-referrer-when-downgrade">
         </iframe>
         <a class="consultorio__mapa-legenda" href="https://www.google.com/maps/search/?api=1&amp;query=Instituto%20M%C3%A9dico%20Itapo%C3%A3%2C%20Rua%20Humberto%20Serrano%2C%20995%2C%20Vila%20Velha%20-%20ES" target="_blank" rel="noopener">
-          Abrir no Google Maps <span aria-hidden="true">↗</span>
+          Abrir no Google Maps <span class="seta" aria-hidden="true"></span>
         </a>
       </div>
     </div>
   </section>
-  <section id="duvidas" class="duvidas fundo-claro">
+  <section id="duvidas" class="duvidas">
     <div class="container">
       <h2>Dúvidas frequentes</h2>
 
@@ -414,7 +419,18 @@
   </section>
 </main>
 <footer class="rodape">
-  <div class="container rodape__layout">
+  <div class="container">
+    <div class="rodape__agendamento">
+      <h2 class="rodape__chamada">Agende sua consulta</h2>
+      <p>
+        Solicite um horário pelo WhatsApp e receba por lá a confirmação
+        e as orientações para a consulta.
+      </p>
+      <a class="cta rodape__cta" href="https://wa.me/5527000000000" target="_blank" rel="noopener">
+        Agendar pelo WhatsApp
+      </a>
+    </div>
+
     <div class="rodape__identidade">
       <strong class="rodape__marca">Dr. Geraldo Andrade do Norte</strong>
       <p class="rodape__posicionamento">
@@ -427,22 +443,11 @@
       </p>
     </div>
 
-    <div class="rodape__agendamento">
-      <h2 class="rodape__chamada">Agende sua consulta</h2>
-      <p>
-        Solicite um horário pelo WhatsApp e receba por lá a confirmação
-        e as orientações para a consulta.
-      </p>
-      <a class="cta rodape__cta" href="https://wa.me/5527000000000" target="_blank" rel="noopener">
-        Agendar pelo WhatsApp
-      </a>
-    </div>
-
     <div class="rodape__base">
       <p class="rodape__aviso">
         As informações deste site são gerais e não substituem uma avaliação médica individual.
       </p>
-      <a class="rodape__topo" href="#topo">Voltar ao topo <span aria-hidden="true">↑</span></a>
+      <a class="rodape__topo" href="#topo">Voltar ao topo <span class="seta seta--cima" aria-hidden="true"></span></a>
     </div>
   </div>
 </footer>

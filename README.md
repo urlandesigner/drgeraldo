@@ -8,12 +8,13 @@ incorporação externa, carregada do Google Maps.
 - Especificação: `docs/superpowers/specs/2026-09-11-site-dr-geraldo-design.md`
 - Plano: `docs/superpowers/plans/2026-09-11-site-dr-geraldo.md`
 
-11. `og:image` já usa URL absoluta em `drgeraldo.vercel.app`. Se o domínio próprio for configurado, trocar `og:url`, `og:image` e `twitter:image`.
+## Rodar local
 
     python3 -m http.server 8770 --bind 127.0.0.1
 
 Abrir <http://127.0.0.1:8770>. O navegador guarda HTML e CSS em cache — ao conferir
 alterações, use um parâmetro novo na URL (`?v=2`) ou force a recarga.
+Ao mudar o `styles.css`, aumente também o número em `styles.css?v=8` no `index.html`.
 
 ## Verificar
 
@@ -22,7 +23,7 @@ alterações, use um parâmetro novo na URL (`?v=2`) ou force a recarga.
 Checa ausência de JavaScript, palavras proibidas, presença do CRM, seções obrigatórias,
 `alt` nas imagens, metadados, marcadores de pendência e `<h1>` único.
 
-Lighthouse medido em 2026-09-24: **100 / 100 / 100 / 100**
+Lighthouse medido em 2026-12-07: **100 / 100 / 100 / 100**
 (performance, acessibilidade, boas práticas, SEO). O Lighthouse exige URL servida,
 não caminho de arquivo:
 
@@ -30,12 +31,12 @@ não caminho de arquivo:
 
 ## Pendências antes de publicar
 
-1. ~~Foto da abertura~~ — feito: `img/banner.png` é o fundo da seção.
-   `img/drgeraldo.png` e `img/drgeraldooff.png` ficaram sem uso; mantidos no
-   repositório como originais, fora do deploy pelo `.vercelignore`.
+1. ~~Foto da abertura~~ — feito: `img/banner.png` é o fundo da seção, e
+   `img/consultorio-*.webp` (seção "Sobre") sai de `img/drgeraldo.png`. Os
+   originais ficam fora do deploy pelo `.vercelignore`.
    Falta: autorização de uso da imagem, e o logo do IMI aparece no bolso do
-   jaleco (ver item de autorização das cores do IMI). Se houver uma segunda
-   foto, ela cabe na seção "Sobre".
+   jaleco (ver item de autorização das cores do IMI). As duas
+   fotos são da mesma pose; uma segunda foto de verdade cabe na seção "Sobre".
 2. Bio e formação (faculdade, ano, residência, sociedades)
 3. Confirmação de RQE — sem ele, o site não pode chamá-lo de endocrinologista.
    Dois pontos dependem disso: a linha "Atuação em endocrinologia e metabologia"
@@ -59,7 +60,7 @@ não caminho de arquivo:
 8. Autorização para usar as cores do IMI
 9. Validar com o CRM-ES a reprodução de depoimentos de pacientes
 10. Consentimento do paciente nomeado no quarto depoimento
-11. Trocar `og:image` para URL absoluta quando o domínio existir
+11. `og:image` já usa URL absoluta em `drgeraldo.vercel.app`. Se o domínio próprio for configurado, trocar `og:url`, `og:image` e `twitter:image`.
 
 ## Privacidade
 
