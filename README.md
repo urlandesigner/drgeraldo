@@ -14,7 +14,7 @@ incorporação externa, carregada do Google Maps.
 
 Abrir <http://127.0.0.1:8770>. O navegador guarda HTML e CSS em cache — ao conferir
 alterações, use um parâmetro novo na URL (`?v=2`) ou force a recarga.
-Ao mudar o `styles.css`, aumente também o número em `styles.css?v=8` no `index.html`.
+Ao mudar o `styles.css`, aumente também o número em `styles.css?v=9` no `index.html`.
 
 ## Verificar
 
@@ -23,7 +23,7 @@ Ao mudar o `styles.css`, aumente também o número em `styles.css?v=8` no `index
 Checa ausência de JavaScript, palavras proibidas, presença do CRM, seções obrigatórias,
 `alt` nas imagens, metadados, marcadores de pendência e `<h1>` único.
 
-Lighthouse medido em 2026-12-07: **100 / 100 / 100 / 100**
+Lighthouse medido em 2026-12-24: **100 / 100 / 100 / 100**
 (performance, acessibilidade, boas práticas, SEO). O Lighthouse exige URL servida,
 não caminho de arquivo:
 
@@ -31,12 +31,12 @@ não caminho de arquivo:
 
 ## Pendências antes de publicar
 
-1. ~~Foto da abertura~~ — feito: `img/banner.png` é o fundo da seção, e
-   `img/consultorio-*.webp` (seção "Sobre") sai de `img/drgeraldo.png`. Os
-   originais ficam fora do deploy pelo `.vercelignore`.
-   Falta: autorização de uso da imagem, e o logo do IMI aparece no bolso do
-   jaleco (ver item de autorização das cores do IMI). As duas
-   fotos são da mesma pose; uma segunda foto de verdade cabe na seção "Sobre".
+1. Fotos: `img/abertura-*.webp` (abertura) é recorte de `img/drgeraldo.png`, e
+   `img/retrato-*.webp` (seção "Sobre") sai de `img/drgeraldooff.png`. Os originais
+   ficam fora do deploy pelo `.vercelignore`. As duas são da mesma pose: faltam uma
+   segunda foto dele e fotos reais do consultório.
+   Falta também a autorização de uso da imagem; o logo do IMI aparece no bolso do
+   jaleco (ver item de autorização das cores do IMI).
 2. Bio e formação (faculdade, ano, residência, sociedades)
 3. Confirmação de RQE — sem ele, o site não pode chamá-lo de endocrinologista.
    Dois pontos dependem disso: a linha "Atuação em endocrinologia e metabologia"
@@ -68,14 +68,18 @@ Sem formulário, banco ou analytics próprio. O site não recebe nem armazena da
 visitante. O mapa incorporado carrega conteúdo de terceiros; o Google pode processar
 dados técnicos e usar cookies conforme as políticas do Google Maps.
 
-12. As "13 avaliações" estão escritas à mão em três lugares (abertura,
-    seção de pacientes e o link do Doctoralia). Se o número mudar, atualizar os três.
+12. As "13 avaliações" estão escritas à mão em dois lugares (faixa de fatos e botão
+    do Doctoralia). Se o número mudar, atualizar os dois.
 
-13. `img/og-hero.jpg` é a captura da abertura (hero) em 1200×630. Se o texto ou a
+13. `img/og-abertura.jpg` é a captura da abertura em 1200×630. Se o texto ou a
     foto da abertura mudarem, refazer a captura com um nome de arquivo novo: o
     Vercel serve `/img/*` como `immutable` e o WhatsApp guarda o preview pela URL.
 
-14. A avaliação que aparece na abertura ("Você sai do consultório sem nenhuma
-    dúvida", paciente anônimo, janeiro de 2017) é a mesma já publicada na seção
-    de pacientes. Ela deixa o depoimento muito mais visível, o que aumenta o peso
-    do item 9 — validar com o CRM-ES a reprodução de depoimentos.
+14. A avaliação da abertura ("Explica as coisas olhando nos seus olhos", paciente
+    anônimo, novembro de 2018) aparece só ali, e as outras três na seção de
+    pacientes. O destaque aumenta o peso do item 9: validar com o CRM-ES a
+    reprodução de depoimentos.
+
+15. Sem uso desde o redesenho de 2026-12-24: `fonts/fraunces-*`, `fonts/karla-*`,
+    `img/banner*`, `img/consultorio-*`. `img/og-hero.jpg` serve só a links já
+    compartilhados.
