@@ -42,7 +42,9 @@ não caminho de arquivo:
    Dois pontos dependem disso: a linha "Atuação em endocrinologia e metabologia"
    nas credenciais, e o campo `medicalSpecialty` do JSON-LD (removido por ora —
    os dados estruturados afirmavam a especialidade que o texto visível evita).
-4. Número de WhatsApp correto
+4. Número de WhatsApp correto. O médico não agenda pelo WhatsApp: o botão é só de
+   contato ("Falar com o consultório"). Falta saber como a consulta é marcada; a
+   pergunta "Como marco uma consulta?" saiu das dúvidas até termos a resposta.
 5. ~~Endereço~~ — Rua Humberto Serrano, 995 · Itapoã, Vila Velha — ES · 29101-463.
    Três fontes batem na rua: as coordenadas do link do Maps (−20.3512209,
    −40.2880954), a ficha do próprio IMI no Doctoralia e os Correios. O número
@@ -71,7 +73,7 @@ dados técnicos e usar cookies conforme as políticas do Google Maps.
 12. As "13 avaliações" estão escritas à mão em dois lugares (faixa de fatos e botão
     do Doctoralia). Se o número mudar, atualizar os dois.
 
-13. `img/og-abertura.jpg` é a captura da abertura em 1200×630. Se o texto ou a
+13. `img/og-contato.jpg` é a captura da abertura em 1200×630. Se o texto ou a
     foto da abertura mudarem, refazer a captura com um nome de arquivo novo: o
     Vercel serve `/img/*` como `immutable` e o WhatsApp guarda o preview pela URL.
 
